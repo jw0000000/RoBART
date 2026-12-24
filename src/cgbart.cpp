@@ -842,7 +842,7 @@ Rcpp::List cgbart(
   size_t rot_timing_cnt = 0;
   for(size_t i=0;i<total;i++) {
     const size_t iter1 = i + 1;
-    if(verbose && i%printevery==0) printf("done %zu (out of %lu)\n",i,nd+burn);
+    if(verbose && i%printevery==0) printf("done %zu (out of %zu)\n",i,nd+burn);
     if(i==(burn/2)&&dart) bm.startdart();
 
     const bool sigma_freeze_now = (type == 1 && freeze_sigma_after_warmup && (iter1 >= (rot_warmup_iters + 1)));
