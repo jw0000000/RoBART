@@ -197,7 +197,7 @@ prior used at that iteration. Whole posterior diagnostics remain conditional
 on coordinate/depth hyperparameters; they do not include every hyperprior term.
 
 
-Quantile coordinate evaluation uses the versioned ordered\_dot\_v1 rule:
+Quantile coordinate evaluation uses the versioned \code{ordered_dot_v1} rule:
 separately rounded multiplication and addition in increasing input-column order.
 Initialization, proposed endpoints, current caches and test/snapshot evaluation
 use the same rule. An arbitrary BLAS product is not an exact substitute at
@@ -241,7 +241,7 @@ prediction replay requires the same draw's tree, Q, per-tree grid and offset;
 tree strings or a common static grid alone are insufficient.
 }
 \value{Posterior draws, prediction summaries, optional tree/rotation/grid snapshots and effective settings.}
-\seealso{\code{\link{robart}}, \code{\link{robart_control}}, \code{\link{wbart}}}
+
 
 \section{Input safety and DART controls}{
 Iteration counts are checked in R and again at the native boundary. Invalid raw
@@ -266,7 +266,10 @@ Invalid \code{NA}, \code{NaN} and positive-infinite log densities are errors.
 The finite-value CPO formula and all binary postprocessing remain unchanged.
 }
 
-\seealso{\code{\link{robart}}, \code{\link{robart-package}}}
+\seealso{
+  \code{\link{robart}}, \code{\link{robart_control}},
+  \code{\link{wbart}}, \code{\link{robart-package}}
+}
 \examples{
 set.seed(8)
 x <- matrix(rnorm(120), 40, 3)
