@@ -44,4 +44,4 @@ jobs:
         with:
           build_args: 'c("--no-manual")'
           args: 'c("--no-manual", "--as-cran")'
-          error-on: 'warning'
+          error-on: '"warning"'
